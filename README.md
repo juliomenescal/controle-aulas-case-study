@@ -4,7 +4,7 @@
 
 I took this project from a problem in my own work to a product in use: requirements, product decisions, acceptance criteria and releases. The code was written with AI and judged by tests, reviews and those criteria.
 
-[Case study](docs/CASE_STUDY.md) · [Architecture](docs/ARCHITECTURE.md) · [Video, 74 s](assets/demo/controle-aulas-demo.mp4) · [Leia em português](README.pt-BR.md)
+[Case study](docs/CASE_STUDY.md) · [Architecture](docs/ARCHITECTURE.md) · [Video (MP4)](https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4) · [Leia em português](README.pt-BR.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
@@ -43,10 +43,10 @@ Each lesson is both an appointment and a financial fact, so the system answers t
 ## Product preview
 
 <p align="center">
-  <a href="assets/demo/controle-aulas-demo.mp4"><img src="assets/demo/controle-aulas-preview.webp" width="800" alt="Animated preview: a pending lesson is paid in full and the finance screen updates"></a>
+  <a href="https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4"><img src="assets/demo/controle-aulas-preview.webp" width="800" alt="Animated preview: a pending lesson is paid in full and the finance screen updates"></a>
 </p>
 
-A pending lesson is paid in full, and the finance screen follows. [Watch the full video](assets/demo/controle-aulas-demo.mp4) (74 seconds, no sound), recorded in the real application with synthetic data.
+A pending lesson is paid in full, and the finance screen follows. [Download the full video](https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4) (MP4, 74 seconds, 5.7 MB, no sound), recorded in the real application with synthetic data.
 
 | Taught, not paid | Paid a week later | Corrected by voiding |
 |:---:|:---:|:---:|

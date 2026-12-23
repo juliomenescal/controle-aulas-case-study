@@ -4,7 +4,7 @@
 
 Levei este projeto de um problema do meu próprio trabalho até um produto em uso: requisitos, decisões de produto, critérios de aceitação e publicações. O código foi escrito com IA e avaliado por testes, revisões e esses critérios.
 
-[Estudo de caso (em inglês)](docs/CASE_STUDY.md) · [Arquitetura (em inglês)](docs/ARCHITECTURE.md) · [Vídeo, 74 s](assets/demo/controle-aulas-demo.mp4) · [Read in English](README.md)
+[Estudo de caso (em inglês)](docs/CASE_STUDY.md) · [Arquitetura (em inglês)](docs/ARCHITECTURE.md) · [Vídeo (MP4)](https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4) · [Read in English](README.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
@@ -43,10 +43,10 @@ Cada aula é compromisso e também fato financeiro. Por isso, o sistema responde
 ## O produto
 
 <p align="center">
-  <a href="assets/demo/controle-aulas-demo.mp4"><img src="assets/demo/controle-aulas-preview.webp" width="800" alt="Prévia animada: uma aula pendente é paga por inteiro e a tela financeira se atualiza"></a>
+  <a href="https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4"><img src="assets/demo/controle-aulas-preview.webp" width="800" alt="Prévia animada: uma aula pendente é paga por inteiro e a tela financeira se atualiza"></a>
 </p>
 
-Uma aula pendente é paga por inteiro, e o Financeiro acompanha. [Assista ao vídeo completo](assets/demo/controle-aulas-demo.mp4) (74 segundos, sem som), gravado no aplicativo real com dados sintéticos.
+Uma aula pendente é paga por inteiro, e o Financeiro acompanha. [Baixe o vídeo completo](https://github.com/juliomenescal/controle-aulas-case-study/raw/main/assets/demo/controle-aulas-demo.mp4) (MP4, 74 segundos, 5,7 MB, sem som), gravado no aplicativo real com dados sintéticos.
 
 | Dada, ainda não paga | Paga uma semana depois | Corrigida por anulação |
 |:---:|:---:|:---:|
