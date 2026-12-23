@@ -4,7 +4,7 @@
 
 ## What was executed
 
-All results are from 23 December 2026, on isolated copies of the same version, without production credentials.
+All results are from 23 December 2026, on isolated copies of the same version, without production credentials. The 355 tests passed across separate runs, not in a single one, and the last two groups used the disposable stack. The test runner output for all five groups is kept privately.
 
 | Group | Tests | Passed | Runs against |
 |---|---:|---:|---|

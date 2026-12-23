@@ -48,7 +48,7 @@ The third row is worth a second look: the review was useful and also partly wron
 
 **The decision.** Rejected and removed before release. A faster opening does not justify accepting a credential that should no longer work.
 
-**What was kept.** The app starts the same request earlier, while the session is being renewed, and does not extend how long a key is trusted. If the key service is unavailable, the user gets an error, never an old key. Tests lock in both behaviours, so a later change cannot quietly bring the cache back.
+**What was kept.** The app starts the same request earlier, while the session is being renewed, and does not extend how long a key is trusted. The library can still trust a key it already holds for up to ten minutes, so revocation is not instant. After that, if the key service is unavailable, the user gets an error, not an old key. Tests cover this behaviour, so a later change cannot quietly bring the cache back.
 
 The gain is smaller, and that was accepted.
 

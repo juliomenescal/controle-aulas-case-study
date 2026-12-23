@@ -59,6 +59,8 @@ Uma aula pendente é paga por inteiro, e o Financeiro acompanha. [Baixe o vídeo
 | <img src="assets/screenshots/lesson-pending.png" width="240" alt="Aula de 9 de dezembro, R$ 260, pagamento pendente"> | <img src="assets/screenshots/lesson-paid-late.png" width="240" alt="Aula de 25 de novembro, R$ 260, paga em 2 de dezembro"> | <img src="assets/screenshots/payment-void.png" width="240" alt="Aula paga uma vez, com um lançamento anterior anulado"> |
 | A pendência mais comum | Quitada por inteiro, em outro mês | Exceção: o lançamento errado continua visível |
 
+Capturas em tamanho completo: [aula pendente](assets/screenshots/lesson-pending.png) · [paga uma semana depois](assets/screenshots/lesson-paid-late.png) · [lançamento anulado](assets/screenshots/payment-void.png)
+
 ![Tela financeira com as aulas dadas e ainda não pagas, ao lado do resumo do mês](assets/screenshots/receivables.png)
 
 ## Onde estão as evidências
@@ -111,4 +113,4 @@ O aplicativo em uso guarda informações reais de alunos reais. Por isso, endere
 
 Projeto pessoal, usado por uma pessoa: eu. O código é privado e não faz parte deste repositório, que documenta o trabalho como caso de portfólio.
 
-**Direitos.** Todos os direitos reservados. Você pode ler e compartilhar o link. Nenhuma licença é concedida para reutilizar textos, imagens ou o aplicativo. Os diagramas incorporam parte da fonte Geist, que tem licença própria (SIL Open Font License 1.1).
+**Direitos.** Todos os direitos reservados. Você pode ler e compartilhar o link. Nenhuma licença é concedida para reutilizar textos, imagens ou o aplicativo. Os diagramas incorporam parte da fonte [Geist](https://github.com/vercel/geist-font), que tem licença própria ([SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)).

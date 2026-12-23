@@ -59,6 +59,8 @@ A pending lesson is paid in full, and the finance screen follows. [Download the 
 | <img src="assets/screenshots/lesson-pending.png" width="240" alt="Lesson of 9 December, R$ 260, payment pending"> | <img src="assets/screenshots/lesson-paid-late.png" width="240" alt="Lesson of 25 November, R$ 260, paid on 2 December"> | <img src="assets/screenshots/payment-void.png" width="240" alt="Lesson paid once, with an earlier entry shown as voided"> |
 | The usual kind of pending amount | Settled in full, in another month | Exceptional: a wrong entry stays visible |
 
+Full-size screenshots: [pending lesson](assets/screenshots/lesson-pending.png) · [paid a week later](assets/screenshots/lesson-paid-late.png) · [voided entry](assets/screenshots/payment-void.png)
+
 ![Finance screen listing lessons taught and still unpaid, next to the monthly summary](assets/screenshots/receivables.png)
 
 ## Where the evidence is
@@ -111,4 +113,4 @@ The live application holds real information about real students, so its address,
 
 A personal project, in use by one person: me. The source code is private and is not part of this repository, which documents the work as a portfolio case.
 
-**Rights.** All rights reserved. You may read and link to this material. No licence is granted to reuse the text, images or application. The diagrams embed a subset of the Geist typeface, which has its own licence (SIL Open Font License 1.1).
+**Rights.** All rights reserved. You may read and link to this material. No licence is granted to reuse the text, images or application. The diagrams embed a subset of the [Geist](https://github.com/vercel/geist-font) typeface, which has its own licence ([SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)).

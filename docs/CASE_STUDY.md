@@ -47,7 +47,7 @@ Take a R$ 260 lesson taught on 25 November and paid on 2 December. Asking "how m
 
 ![Finance screen with cash received, pending, forecast and a projection chart](../assets/screenshots/finance-desktop.png)
 
-For any period, the amount earned equals the amount received for those lessons plus the amount still pending. That identity follows from the definitions, and a test checks it with 400 pseudo-random lessons to catch regressions.
+For any period, the amount earned, meaning the amount due for its completed lessons and any cancellation fees, equals the part already settled plus the balance still pending. That identity follows from the definitions, and a test checks it with 400 pseudo-random lessons to catch regressions. Anything paid above the amount due is credit and stays outside this sum.
 
 Partial payments, early payments and cancellation fees are supported as well. They are rare in practice, so they shaped the rules but not the main screens.
 

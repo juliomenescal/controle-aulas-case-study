@@ -131,7 +131,7 @@ Calendar integration is one-way and manual: a pre-filled Google Calendar link or
 | Choice | Gain | Cost |
 |---|---|---|
 | Rules in SQL and TypeScript | Atomic writes and fast screens | Two implementations to keep aligned, compared by a test |
-| No persistent data cache | Figures are always current | Every screen depends on the network |
+| No persistent data cache | Figures are recalculated from new server reads | Every screen depends on the network, and separate reads do not share one transactional snapshot |
 | Lessons generated on read | No scheduled job to run | A read can trigger a write |
 | Manual calendar | No external credentials to protect | No automatic updates |
 
