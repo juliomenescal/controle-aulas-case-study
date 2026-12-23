@@ -1,0 +1,13 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Never part of this repository
+.env*
+*.sql
+*.log
+*.har
+*.zip
