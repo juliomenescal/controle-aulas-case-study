@@ -15,7 +15,11 @@ I took this project from a problem in my own work to a product in use: requireme
 
 ## The problem
 
-I teach private lessons. A lesson is not just a time slot: it has an agreed price, it can repeat, move or be cancelled, and it may be taught before the money arrives. A calendar knows when it happens. A bank statement knows when money came in. Neither knows which payment settles which lesson.
+I study Electronic and Computer Engineering at the Federal University of Rio de Janeiro (UFRJ). For about two and a half years I have also taught private lessons in mathematics, physics and chemistry, to students from middle school to the first years of an engineering degree.
+
+As the number of students grew, so did the work of keeping track: recurring and one-off lessons, different addresses, and students who pay after each lesson, by the week or by the month. Google Calendar handled my appointments, but I wanted a more personal tool that connected each lesson to its payment. That is how Controle Aulas began.
+
+A lesson is not just a time slot: it has an agreed price, it can repeat, move or be cancelled, and it may be taught before the money arrives. A calendar knows when it happens. A bank statement knows when money came in. Neither knows which payment settles which lesson.
 
 ## The solution
 
@@ -24,6 +28,8 @@ Each lesson is both an appointment and a financial fact, so the system answers t
 - **How much did I earn?** By the date of the lesson.
 - **How much came in?** By the date of the payment.
 - **What is still owed?** Lessons already taught and not yet paid.
+
+It also works with tools I already used. Lessons are added to Google Calendar by hand, through a pre-filled link or, for recurring lessons, an `.ics` file, and addresses open in Google Maps.
 
 <p align="center">
   <picture>

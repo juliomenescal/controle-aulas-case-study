@@ -15,7 +15,11 @@ Levei este projeto de um problema do meu próprio trabalho até um produto em us
 
 ## O problema
 
-Dou aulas particulares. Uma aula não é apenas um horário: ela tem um preço combinado, pode se repetir, mudar de data ou ser cancelada, e pode acontecer antes de o dinheiro entrar. A agenda sabe quando ela acontece. O extrato sabe quando o dinheiro chegou. Nenhum dos dois sabe qual pagamento quita qual aula.
+Estudo Engenharia Eletrônica e de Computação na Universidade Federal do Rio de Janeiro (UFRJ). Há cerca de dois anos e meio, também dou aulas particulares de Matemática, Física e Química para alunos do Ensino Fundamental II, do Ensino Médio e do Ciclo Básico de Engenharia.
+
+Com mais alunos, ficou mais difícil acompanhar tudo: aulas recorrentes e pontuais, endereços diferentes e alunos que pagam após cada aula, por semana ou por mês. O Google Agenda organizava meus compromissos, mas eu queria uma ferramenta mais pessoal, que ligasse cada aula ao seu pagamento. Foi assim que surgiu o Controle Aulas.
+
+Uma aula não é apenas um horário: ela tem um preço combinado, pode se repetir, mudar de data ou ser cancelada, e pode acontecer antes de o dinheiro entrar. A agenda sabe quando ela acontece. O extrato sabe quando o dinheiro chegou. Nenhum dos dois sabe qual pagamento quita qual aula.
 
 ## A solução
 
@@ -24,6 +28,8 @@ Cada aula é compromisso e também fato financeiro. Por isso, o sistema responde
 - **Quanto eu ganhei?** Pela data da aula.
 - **Quanto entrou?** Pela data do pagamento.
 - **Quanto falta receber?** Aulas já dadas e ainda não pagas.
+
+Ele também funciona com ferramentas que eu já usava. As aulas são adicionadas ao Google Agenda manualmente, por um link preenchido ou, no caso das recorrentes, por um arquivo `.ics`, e os endereços abrem no Google Maps.
 
 <p align="center">
   <picture>

@@ -6,9 +6,13 @@ This is the story of how a scheduling problem turned out to be a problem of stat
 
 ## The need
 
-I teach private lessons. Lessons are normally paid in full, though not always on the day they are taught. What is pending is usually a lesson already given.
+I study Electronic and Computer Engineering at UFRJ, the Federal University of Rio de Janeiro, and for about two and a half years I have also taught private lessons in mathematics, physics and chemistry. My students range from middle school and high school to the first years of an engineering degree.
 
-The system had to show, in one place, what is planned for the week, what has been earned, what has come in, and which lessons are still unpaid.
+As their number grew, the routine became harder to organise. Some lessons repeat and others happen once, they take place at different addresses, and some students pay after each lesson while others pay weekly or monthly. Lessons are normally paid in full, though not always on the day they are taught. What is pending is usually a lesson already given.
+
+I used Google Calendar for my appointments, and it did that job. What I missed was a tool shaped around my own work, where the lesson, the student, the place and the payment were connected. That is where the idea for Controle Aulas came from.
+
+The system had to show, in one place, what is planned for the week, what has been earned, what has come in, and which lessons are still unpaid. It also had to leave room for familiar tools: lessons can be added to Google Calendar by hand, through a pre-filled link or an `.ics` file for recurring series, and an address opens in Google Maps, which takes care of directions.
 
 <p align="center"><img src="../assets/screenshots/week-mobile.png" width="280" alt="Weekly agenda on a phone, with lessons scheduled, pending and paid"></p>
 
